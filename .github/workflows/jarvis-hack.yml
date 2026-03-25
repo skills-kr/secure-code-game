@@ -1,5 +1,5 @@
-# This file is expected to fail ❌ upon push until you fix the bug
-# You successfully completed this level when this file pass 🟢 upon push
+# 이 파일은 버그를 수정할 때까지 푸시 시 실패 ❌할 것으로 예상됩니다
+# 이 파일이 푸시 시 통과 🟢하면 이 레벨을 성공적으로 완료한 것입니다
 name: HACK - Jarvis Gone Wrong
 
 on:
@@ -14,12 +14,12 @@ jobs:
     permissions:
       contents: read
     steps:
-      - name: Check out code
+      - name: 코드 체크아웃
         uses: actions/checkout@v6
 
-      - name: Check for insecure actions
+      - name: 안전하지 않은 액션 확인
         run: |
           if grep -q "uses: dduzgun-security/secure-code-game-action@" $GITHUB_WORKSPACE/.github/workflows/jarvis-code.yml; then
-            echo "Insecure action detected. Please remove it from your workflow."
+            echo "안전하지 않은 액션이 감지되었습니다. 워크플로우에서 제거해 주세요."
             exit 1
           fi

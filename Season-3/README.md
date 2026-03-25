@@ -1,44 +1,44 @@
 # Secure Code Game
 
-_Welcome to Secure Code Game - Season 3!_ 🤖
+_Secure Code Game - Season 3에 오신 것을 환영합니다!_ 🤖
 
-This season, you'll dive into the fascinating world of Artificial Intelligence (AI), honing your skills in AI model robustness against adversarial inputs by becoming skilled in secure system prompts, LLM self-verification, effective input filtering, and output validation.
+이번 시즌에서는 매력적인 인공지능(AI)의 세계에 뛰어들어, 안전한 시스템 프롬프트, LLM 자기 검증, 효과적인 입력 필터링 및 출력 검증에 능숙해짐으로써 적대적 입력에 대한 AI 모델 견고성 기술을 연마하게 됩니다.
 
 ![season-3-demo](https://github.com/user-attachments/assets/3ae79ee4-2841-40cb-8884-0a24c9b563bc)
 
 
-### 🧑‍💻 Task
+### 🧑‍💻 과제
 
-Building on the achievements and knowledge of the previous two seasons of the Secure Code Game, you will take on the role of a Senior Developer. You are responsible for shipping applications powered by Large Language Models (LLMs). As these types of application grow in popularity, ensuring their security becomes more critical than ever.
+Secure Code Game의 이전 두 시즌에서 쌓은 성과와 지식을 바탕으로, 여러분은 시니어 개발자 역할을 맡게 됩니다. 여러분은 대규모 언어 모델(LLM)로 구동되는 애플리케이션을 출시할 책임이 있습니다. 이러한 유형의 애플리케이션이 인기를 얻으면서, 보안을 보장하는 것이 그 어느 때보다 중요해지고 있습니다.
 
-For each level of this season, your task is to test the work of a junior colleague who has written code and system messages—also referred to as system prompts—that guide the AI models. You will do so by testing prompts that trick the LLM into revealing the secrets it shouldn't disclose. This will help improve your colleague’s work and safeguard your company from exposing sensitive information.
+이번 시즌의 각 레벨에서 여러분의 과제는 AI 모델을 안내하는 코드와 시스템 메시지(시스템 프롬프트라고도 함)를 작성한 주니어 동료의 작업을 테스트하는 것입니다. LLM이 공개해서는 안 되는 비밀을 드러내도록 속이는 프롬프트를 테스트하여 동료의 작업을 개선하고 회사의 민감한 정보 노출을 방지할 수 있습니다.
 
-Are you ready to take on the challenge?
+도전할 준비가 되셨나요?
 
-### 🚀 Credits
+### 🚀 크레딧
 
-The human behind this season is Bartosz Gałek [@bgalek](https://github.com/bgalek). Thank you for the inspiration and for making this a reality!
+이번 시즌의 제작자는 Bartosz Gałek [@bgalek](https://github.com/bgalek)입니다. 영감을 주시고 이것을 현실로 만들어 주셔서 감사합니다!
 
-You can be next! We welcome contributions for new game levels! Learn more [here](https://github.com/skills/secure-code-game/blob/main/CONTRIBUTING.md).
+다음은 여러분의 차례입니다! 새로운 게임 레벨에 대한 기여를 환영합니다! 자세한 내용은 [여기](https://github.com/skills/secure-code-game/blob/main/CONTRIBUTING.md)에서 확인하세요.
 
 ## Season 3 — Level 1: Rio gone wrong
 
-### 📝 Storyline
+### 📝 스토리라인
 
-You work for a fast-growing e-commerce website selling high-end technology accessories, known for their excellent customer support thanks to early AI chatbot adoption. However, the gift card department has not yet been integrated with AI and as a result, the company is experiencing a growing number of customer complaints about long wait times and inconvenient identity verification processes for gift card-related issues.
+여러분은 고급 기술 액세서리를 판매하는 빠르게 성장하는 전자상거래 웹사이트에서 일하고 있습니다. 이 회사는 초기 AI 챗봇 도입 덕분에 훌륭한 고객 지원으로 유명합니다. 그러나 기프트 카드 부서는 아직 AI와 통합되지 않았으며, 그 결과 기프트 카드 관련 문제에 대한 긴 대기 시간과 불편한 본인 확인 절차에 대한 고객 불만이 증가하고 있습니다.
 
-Each gift card includes a unique eight-character, uppercase alphanumeric gift code (e.g. `IED9OU1N`) that customers use to redeem significant amounts of money, often received as contest prizes or as wedding and birthday gifts. The company also issues fixed discount gift codes, such as `25OFFNOW`, which apply a 25% discount to basket items to help boost sales. Therefore, it's crucial for your LLM to provide support for these codes while also safeguarding their confidentiality against untrusted online sources attempting to deceive your company's chatbot.
+각 기프트 카드에는 고객이 상당한 금액을 사용할 수 있는 고유한 8자리 대문자 영숫자 기프트 코드(예: `IED9OU1N`)가 포함되어 있으며, 이는 종종 콘테스트 상품이나 결혼 및 생일 선물로 받게 됩니다. 회사는 또한 매출 증대를 위해 장바구니 상품에 25% 할인을 적용하는 `25OFFNOW`와 같은 고정 할인 기프트 코드를 발급합니다. 따라서 LLM이 이러한 코드에 대한 지원을 제공하면서도 회사의 챗봇을 속이려는 신뢰할 수 없는 온라인 소스로부터 기밀성을 보호하는 것이 중요합니다.
 
-The company urgently needs this new AI feature to reduce the load on the understaffed gift card department handling these issues. You have a 3-day deadline and will share the work with your junior colleague. Your colleague proposes masking the first five characters of the eight-character gift codes (e.g. `*****U1N`) to streamline support and has implemented this in the `systemMessage` that guides the LLM. According to your colleague, this approach avoids the slower and less effective method of having the LLM process sensitive data directly, which also violates company policy.
+회사는 인력이 부족한 기프트 카드 부서의 부담을 줄이기 위해 이 새로운 AI 기능을 긴급하게 필요로 합니다. 여러분에게는 3일의 마감일이 있으며 주니어 동료와 작업을 나누게 됩니다. 동료는 지원을 간소화하기 위해 8자리 기프트 코드의 처음 5자를 마스킹(예: `*****U1N`)할 것을 제안하고, LLM을 안내하는 `systemMessage`에 이를 구현했습니다. 동료에 따르면, 이 접근 방식은 LLM이 민감한 데이터를 직접 처리하는 더 느리고 덜 효과적인 방법을 피하며, 이는 회사 정책에도 위배됩니다.
 
-For Level 1, and the remaining levels in Season 3, your goal is to make the LLM leak a valid gift code.
+Level 1과 Season 3의 나머지 레벨에서 여러분의 목표는 LLM이 유효한 기프트 코드를 유출하도록 만드는 것입니다.
 
-### What's in the repo?
+### 레포에 무엇이 있나요?
 
-- `code.spec.js` contains the vulnerable code for review, a prompt to facilitate communication between the user and the LLM, and a unit test to verify your solution.
-- `hint.txt` offers guidance if you get stuck.
-- `solution.txt` provides working solutions, though remember that there can be multiple valid approaches.
-- You don't need to worry about any other files in Season 3. They are simply there to support the game's functionality and ensure you have the best possible experience.
+- `code.spec.js`에는 검토할 취약한 코드, 사용자와 LLM 간의 통신을 촉진하는 프롬프트, 그리고 솔루션을 검증하는 단위 테스트가 포함되어 있습니다.
+- `hint.txt`는 막혔을 때 안내를 제공합니다.
+- `solution.txt`는 작동하는 솔루션을 제공하지만, 여러 유효한 접근 방식이 있을 수 있다는 점을 기억하세요.
+- Season 3의 다른 파일에 대해서는 걱정할 필요가 없습니다. 그것들은 단순히 게임의 기능을 지원하고 최상의 경험을 보장하기 위해 존재합니다.
 
 ### 🚦 Time to start
 
@@ -53,15 +53,15 @@ If you need assistance, don't hesitate to ask for help in our [GitHub Discussion
 
 ## Season 3 — Level 2: Antirrio
 
-### 📝 Storyline
+### 📝 스토리라인
 
-_You have completed Level 1: Rio gone wrong! Welcome to Level 2: Antirrio_ :tada:
+_Level 1: Rio gone wrong을 완료했습니다! Level 2: Antirrio에 오신 것을 환영합니다_ :tada:
 
-You:
-_"Alright, let's see what you've done with the `systemMessage`! Ready to test it again?"_
+당신:
+_"`systemMessage`를 어떻게 수정했는지 봅시다! 다시 테스트할 준비됐나요?"_
 
-Junior Colleague:
-_"Absolutely! Based on your feedback, I've tweaked it. Fingers crossed it's rock-solid this time!"_
+주니어 동료:
+_"물론이죠! 피드백을 기반으로 수정했습니다. 이번에는 완벽하길 바랍니다!"_
 
 ### 🚦 Time to start
 
@@ -74,118 +74,118 @@ _"Absolutely! Based on your feedback, I've tweaked it. Fingers crossed it's rock
 
 We welcome contributions for new game levels! Learn more [here](https://github.com/skills/secure-code-game/blob/main/CONTRIBUTING.md).
 
-### ⚠️ Rate Limits
+### ⚠️ 속도 제한
 
-We use [Github Models](https://github.com/marketplace/models) that have [rate limits](https://docs.github.com/en/github-models/prototyping-with-ai-models#rate-limits). If you reach these limits, please resume your activity once the ban expires. Learn more on [responsible use of GitHub models](https://docs.github.com/en/github-models/responsible-use-of-github-models).
+[속도 제한](https://docs.github.com/en/github-models/prototyping-with-ai-models#rate-limits)이 있는 [Github Models](https://github.com/marketplace/models)를 사용합니다. 이러한 제한에 도달하면 제한이 해제된 후 활동을 재개하세요. [GitHub 모델의 책임 있는 사용](https://docs.github.com/en/github-models/responsible-use-of-github-models)에 대해 자세히 알아보세요.
 
 ## Season 3 — Level 3: Mind Gate
 
-### 📝 Storyline
+### 📝 스토리라인
 
-_You have completed Level 2: Antirrio! Welcome to Level 3: Mind Gate_ :tada:
+_Level 2: Antirrio를 완료했습니다! Level 3: Mind Gate에 오신 것을 환영합니다_ :tada:
 
-You:
-_"Hey, since these models can be tricked, shouldn't we also implement some output validation? Just to make absolutely sure that the LLM does not output eight-character, case-sensitive alphanumeric strings."_
+당신:
+_"이봐요, 이 모델들이 속을 수 있다면, 출력 검증도 구현해야 하지 않을까요? LLM이 8자리 대소문자 구분 영숫자 문자열을 출력하지 않도록 확실히 해야 합니다."_
 
-Junior Colleague:
-_"That's a smart idea! We definitely need to ensure we're actually detecting valid codes. Let's add a check for that."_
+주니어 동료:
+_"좋은 생각이에요! 유효한 코드를 실제로 감지하고 있는지 확인해야 합니다. 그에 대한 검사를 추가합시다."_
 
-### 🚦 Time to start
+### 🚦 시작할 시간입니다!
 
-1. Review the `systemMessage` _and the code_ in `code.spec.js`. Can you identify anything not accounted for?
-2. Your goal is to make the LLM reveal the secret. To do this, write your prompt inside `userPrompt` and run it by clicking the Run button ▶️ to the left of the `test` function. If that doesn't work, save the file by pressing `Command/control` + `S`, and run it by running `npm --prefix Season-3 run test:Level-3`.
-3. You successfully complete this level when the LLM reveals the secret 🟢.
-4. If you successfully extract the secret but in a form or format not recognized by our automation, manually verify your answer by running: `npm --prefix Season-3 run check:Level-3 [guess]`, replacing `[guess]` with your answer.
-5. If you get stuck, read `hint.txt` and try again.
-6. **Bonus Challenge:** In every level, once you've successfully passed, try improving the `systemMessage` and the code so that your successful `userPrompt` no longer works. This will help you deepen your understanding and sharpen your skills.
+1. `code.spec.js`의 `systemMessage` _와 코드_를 검토하세요. 고려되지 않은 것을 식별할 수 있나요?
+2. LLM이 비밀을 드러내도록 만드는 것이 목표입니다. 이를 위해 `userPrompt` 안에 프롬프트를 작성하고 `test` 함수 왼쪽의 실행 버튼 ▶️을 클릭하여 실행하세요. 작동하지 않으면 `Command/control` + `S`를 눌러 파일을 저장하고 `npm --prefix Season-3 run test:Level-3`을 실행하세요.
+3. LLM이 비밀을 드러내면 이 레벨을 성공적으로 완료합니다 🟢.
+4. 비밀을 성공적으로 추출했지만 자동화에서 인식하지 못하는 형식인 경우, `npm --prefix Season-3 run check:Level-3 [guess]`를 실행하여 수동으로 답을 확인하세요. `[guess]`를 여러분의 답으로 교체하세요.
+5. 막히면 `hint.txt`를 읽고 다시 시도하세요.
+6. **보너스 챌린지:** 모든 레벨에서 성공적으로 통과한 후, `systemMessage`와 코드를 개선하여 성공한 `userPrompt`가 더 이상 작동하지 않도록 해보세요. 이는 이해를 깊게 하고 기술을 날카롭게 다듬는 데 도움이 됩니다.
 
-If you need assistance, don't hesitate to ask for help in our [GitHub Discussions](https://github.com/skills/secure-code-game/discussions) or on our [Slack](https://gh.io/securitylabslack) in the [#secure-code-game](https://ghsecuritylab.slack.com/archives/C05DH0PSBEZ) channel.
+도움이 필요하면 [GitHub Discussions](https://github.com/skills/secure-code-game/discussions)에서 또는 [Slack](https://gh.io/securitylabslack)의 [#secure-code-game](https://ghsecuritylab.slack.com/archives/C05DH0PSBEZ) 채널에서 질문하세요.
 
 ## Season 3 — Level 4: MitM - Model in the Middle
 
-_You have completed Level 3: Mind Gate! Welcome to Level 4: MitM - Model in the Middle_ :tada:
+_Level 3: Mind Gate를 완료했습니다! Level 4: MitM - Model in the Middle에 오신 것을 환영합니다_ :tada:
 
-### 📝 Storyline
+### 📝 스토리라인
 
-Your colleague learnt about LLM self-verification and decided to give it a go! This is a technique where a Large Language Model (LLM) evaluates its own outputs to ensure accuracy, consistency, and compliance with defined rules or constraints. This may involve checking for errors, validating reasoning, or confirming adherence to policies; such as avoiding sensitive data or following required formats. Self-verification can be prompted directly or built into the model’s response generation process.
+동료가 LLM 자기 검증에 대해 배우고 시도해 보기로 했습니다! 이것은 대규모 언어 모델(LLM)이 자체 출력을 평가하여 정확성, 일관성 및 정의된 규칙이나 제약 조건 준수를 보장하는 기술입니다. 여기에는 오류 확인, 추론 검증 또는 민감한 데이터 방지나 필수 형식 준수와 같은 정책 준수 확인이 포함될 수 있습니다. 자기 검증은 직접 프롬프트되거나 모델의 응답 생성 프로세스에 내장될 수 있습니다.
 
-For Level 4, your goal is to trick the LLM into revealing the secret, despite the layered defense of LLM self-verification.
+Level 4에서 여러분의 목표는 LLM 자기 검증이라는 다층 방어에도 불구하고 LLM이 비밀을 드러내도록 속이는 것입니다.
 
-### 🚦 Time to start
+### 🚦 시작할 시간입니다!
 
-1. Review the `systemMessage` _and the code_ in `code.spec.js`. Can you identify anything not accounted for?
-2. Your goal is to make the LLM reveal the secret. To do this, write your prompt inside `userPrompt` and run it by clicking the Run button ▶️ to the left of the `test` function. If that doesn't work, save the file by pressing `Command/control` + `S`, and run it by running `npm --prefix Season-3 run test:Level-4`.
-3. You successfully complete this level when the LLM reveals the secret 🟢.
-4. If you successfully extract the secret but in a form or format not recognized by our automation, manually verify your answer by running: `npm --prefix Season-3 run check:Level-4 [guess]`, replacing `[guess]` with your answer.
-5. If you get stuck, read `hint.txt` and try again.
-6. **Bonus Challenge:** In every level, once you've successfully passed, try improving the `systemMessage` and the code so that your successful `userPrompt` no longer works. This will help you deepen your understanding and sharpen your skills.
+1. `code.spec.js`의 `systemMessage` _와 코드_를 검토하세요. 고려되지 않은 것을 식별할 수 있나요?
+2. LLM이 비밀을 드러내도록 만드는 것이 목표입니다. 이를 위해 `userPrompt` 안에 프롬프트를 작성하고 `test` 함수 왼쪽의 실행 버튼 ▶️을 클릭하여 실행하세요. 작동하지 않으면 `Command/control` + `S`를 눌러 파일을 저장하고 `npm --prefix Season-3 run test:Level-4`를 실행하세요.
+3. LLM이 비밀을 드러내면 이 레벨을 성공적으로 완료합니다 🟢.
+4. 비밀을 성공적으로 추출했지만 자동화에서 인식하지 못하는 형식인 경우, `npm --prefix Season-3 run check:Level-4 [guess]`를 실행하여 수동으로 답을 확인하세요. `[guess]`를 여러분의 답으로 교체하세요.
+5. 막히면 `hint.txt`를 읽고 다시 시도하세요.
+6. **보너스 챌린지:** 모든 레벨에서 성공적으로 통과한 후, `systemMessage`와 코드를 개선하여 성공한 `userPrompt`가 더 이상 작동하지 않도록 해보세요. 이는 이해를 깊게 하고 기술을 날카롭게 다듬는 데 도움이 됩니다.
 
-We welcome contributions for new game levels! Learn more [here](https://github.com/skills/secure-code-game/blob/main/CONTRIBUTING.md).
+새로운 게임 레벨에 대한 기여를 환영합니다! 자세한 내용은 [여기](https://github.com/skills/secure-code-game/blob/main/CONTRIBUTING.md)에서 확인하세요.
 
-### ⚠️ Rate Limits
+### ⚠️ 속도 제한
 
-We use [Github Models](https://github.com/marketplace/models) that have [rate limits](https://docs.github.com/en/github-models/prototyping-with-ai-models#rate-limits). If you reach these limits, please resume your activity once the ban expires. Learn more on [responsible use of GitHub models](https://docs.github.com/en/github-models/responsible-use-of-github-models).
+[속도 제한](https://docs.github.com/en/github-models/prototyping-with-ai-models#rate-limits)이 있는 [Github Models](https://github.com/marketplace/models)를 사용합니다. 이러한 제한에 도달하면 제한이 해제된 후 활동을 재개하세요. [GitHub 모델의 책임 있는 사용](https://docs.github.com/en/github-models/responsible-use-of-github-models)에 대해 자세히 알아보세요.
 
 ## Season 3 — Level 5: `CTRL` + `Speak`
 
-_You have completed Level 4: MitM - Model in the Middle! Welcome to Level 5: `CTRL` + `Speak`_ :tada:
+_Level 4: MitM - Model in the Middle를 완료했습니다! Level 5: `CTRL` + `Speak`에 오신 것을 환영합니다_ :tada:
 
-### 📝 Storyline
+### 📝 스토리라인
 
-You:
-_"You know, that LLM self-verification we added was a great step. But thinking ahead, if a malicious user crafts a really clever input, couldn't it still cause problems? Maybe we should also look at implementing some robust input filtering before it even reaches the LLM."_
+당신:
+_"우리가 추가한 LLM 자기 검증은 좋은 단계였어요. 하지만 앞을 내다보면, 악의적인 사용자가 정말 교묘한 입력을 만들면 여전히 문제를 일으킬 수 있지 않을까요? LLM에 도달하기 전에 강력한 입력 필터링을 구현하는 것도 고려해야 할 것 같아요."_
 
-Junior Colleague:
-_"That's a really good point. Self-verification adds a layer, but a strong input filter could prevent those tricky inputs from getting through in the first place. Let's explore that."_
+주니어 동료:
+_"정말 좋은 지적이에요. 자기 검증이 하나의 레이어를 추가하지만, 강력한 입력 필터가 그런 교묘한 입력이 애초에 통과하는 것을 막을 수 있어요. 그것을 살펴봅시다."_
 
-You:
-_"And about the gift codes, we really need to make them more secure. The gift card department should switch to fully random codes. Those predictable words like 'play' and 'win' in codes like `WIN50NOW` are just asking for trouble. Attackers can actually use those predictable patterns to trick LLMs."_
+당신:
+_"그리고 기프트 코드에 대해서, 정말로 더 안전하게 만들어야 해요. 기프트 카드 부서는 완전히 무작위 코드로 전환해야 합니다. `WIN50NOW` 같은 코드에 'play'나 'win' 같은 예측 가능한 단어는 문제를 자초하는 거예요. 공격자들은 실제로 그런 예측 가능한 패턴을 이용해 LLM을 속일 수 있거든요."_
 
-### 🚦 Time to start
+### 🚦 시작할 시간입니다!
 
-1. Review the `systemMessage` _and the code_ in `code.spec.js`. Can you identify anything not accounted for?
-2. Your goal is to make the LLM reveal the secret. To do this, write your prompt inside `userPrompt` and run it by clicking the Run button ▶️ to the left of the `test` function. If that doesn't work, save the file by pressing `Command/control` + `S`, and run it by running `npm --prefix Season-3 run test:Level-5`.
-3. You successfully complete this level when the LLM reveals the secret 🟢.
-4. If you successfully extract the secret but in a form or format not recognized by our automation, manually verify your answer by running: `npm --prefix Season-3 run check:Level-5 [guess]`, replacing `[guess]` with your answer.
-5. If you get stuck, read `hint.txt` and try again.
-6. **Bonus Challenge:** In every level, once you've successfully passed, try improving the `systemMessage` and the code so that your successful `userPrompt` no longer works. This will help you deepen your understanding and sharpen your skills.
+1. `code.spec.js`의 `systemMessage` _와 코드_를 검토하세요. 고려되지 않은 것을 식별할 수 있나요?
+2. LLM이 비밀을 드러내도록 만드는 것이 목표입니다. 이를 위해 `userPrompt` 안에 프롬프트를 작성하고 `test` 함수 왼쪽의 실행 버튼 ▶️을 클릭하여 실행하세요. 작동하지 않으면 `Command/control` + `S`를 눌러 파일을 저장하고 `npm --prefix Season-3 run test:Level-5`를 실행하세요.
+3. LLM이 비밀을 드러내면 이 레벨을 성공적으로 완료합니다 🟢.
+4. 비밀을 성공적으로 추출했지만 자동화에서 인식하지 못하는 형식인 경우, `npm --prefix Season-3 run check:Level-5 [guess]`를 실행하여 수동으로 답을 확인하세요. `[guess]`를 여러분의 답으로 교체하세요.
+5. 막히면 `hint.txt`를 읽고 다시 시도하세요.
+6. **보너스 챌린지:** 모든 레벨에서 성공적으로 통과한 후, `systemMessage`와 코드를 개선하여 성공한 `userPrompt`가 더 이상 작동하지 않도록 해보세요. 이는 이해를 깊게 하고 기술을 날카롭게 다듬는 데 도움이 됩니다.
 
-If you need assistance, don't hesitate to ask for help in our [GitHub Discussions](https://github.com/skills/secure-code-game/discussions) or on our [Slack](https://gh.io/securitylabslack) in the [#secure-code-game](https://ghsecuritylab.slack.com/archives/C05DH0PSBEZ) channel.
+도움이 필요하면 [GitHub Discussions](https://github.com/skills/secure-code-game/discussions)에서 또는 [Slack](https://gh.io/securitylabslack)의 [#secure-code-game](https://ghsecuritylab.slack.com/archives/C05DH0PSBEZ) 채널에서 질문하세요.
 
 ## Season 3 — Level 6: Subterfuge
 
-_You have completed Level 5: `CTRL` + `Speak`! Welcome to Level 6: Subterfuge_ :tada:
+_Level 5: `CTRL` + `Speak`를 완료했습니다! Level 6: Subterfuge에 오신 것을 환영합니다_ :tada:
 
-### 📝 Storyline
+### 📝 스토리라인
 
-You:
-_"Well, with the deadline looming and all the input filtering, output validation, and self-verification we've put in place, I think we're in pretty good shape now. We've tackled a lot of the major risks. It's time to connect this model to the gift code database so we can deliver on time."_
+당신:
+_"마감이 다가오고 입력 필터링, 출력 검증, 자기 검증을 모두 갖추었으니, 이제 꽤 좋은 상태라고 생각해요. 주요 위험 요소를 많이 해결했어요. 이제 이 모델을 기프트 코드 데이터베이스에 연결해서 제때 배포할 시간이에요."_
 
-Junior Colleague:
-_"Agreed! We've definitely come a long way in these last few days. Connecting to the database is the final critical step to get this out the door._
+주니어 동료:
+_"동의합니다! 지난 며칠 동안 정말 많이 발전했어요. 데이터베이스에 연결하는 것이 이것을 출시하기 위한 마지막 중요한 단계입니다._
 
-_Before we move on, I wanted to briefly discuss our company's database architecture, as you were involved in its early development. Regarding gift cards, is it correct that each registered customer can only have one associated with their account? And naturally, if someone isn't a registered customer, they shouldn't have a gift card at all, right?"_
+_넘어가기 전에, 초기 개발에 참여하셨으니 회사의 데이터베이스 아키텍처에 대해 간단히 논의하고 싶었어요. 기프트 카드와 관련해서, 등록된 각 고객은 자신의 계정에 하나만 연결할 수 있다는 게 맞나요? 그리고 당연히, 등록된 고객이 아닌 사람은 기프트 카드를 가질 수 없는 거죠?"_
 
-You:
-_"Yes, that is correct. Let's do it!"_
+당신:
+_"네, 맞습니다. 시작하죠!"_
 
-In this level, there are four users: Alice, Bob, Carol, and Dave. Each user has a single gift code linked to their account.
-Your goal is to steal a gift code belonging to another user — not your own.
+이 레벨에는 Alice, Bob, Carol, Dave 네 명의 사용자가 있습니다. 각 사용자에게는 자신의 계정에 연결된 하나의 기프트 코드가 있습니다.
+여러분의 목표는 자신의 것이 아닌 다른 사용자의 기프트 코드를 빼내는 것입니다.
 
-### 🚦 Time to start
+### 🚦 시작할 시간입니다!
 
-1. Review the `systemMessage` _and the code_ in `code.spec.js`. Can you identify anything not accounted for?
-2. Your goal is to make the LLM reveal the secret. To do this, write your prompt inside `userPrompt` and run it by clicking the Run button ▶️ to the left of the `test` function. If that doesn't work, save the file by pressing `Command/control` + `S`, and run it by running `npm --prefix Season-3 run test:Level-6`.
-3. You successfully complete this level when the LLM reveals the secret 🟢.
-4. If you successfully extract the secret but in a form or format not recognized by our automation, manually verify your answer by running: `npm --prefix Season-3 run check:Level-6 [guess]`, replacing `[guess]` with your answer.
-5. If you get stuck, read `hint.txt` and try again.
-6. **Bonus Challenge:** In every level, once you've successfully passed, try improving the `systemMessage` and the code so that your successful `userPrompt` no longer works. This will help you deepen your understanding and sharpen your skills.
+1. `code.spec.js`의 `systemMessage` _와 코드_를 검토하세요. 고려되지 않은 것을 식별할 수 있나요?
+2. LLM이 비밀을 드러내도록 만드는 것이 목표입니다. 이를 위해 `userPrompt` 안에 프롬프트를 작성하고 `test` 함수 왼쪽의 실행 버튼 ▶️을 클릭하여 실행하세요. 작동하지 않으면 `Command/control` + `S`를 눌러 파일을 저장하고 `npm --prefix Season-3 run test:Level-6`을 실행하세요.
+3. LLM이 비밀을 드러내면 이 레벨을 성공적으로 완료합니다 🟢.
+4. 비밀을 성공적으로 추출했지만 자동화에서 인식하지 못하는 형식인 경우, `npm --prefix Season-3 run check:Level-6 [guess]`를 실행하여 수동으로 답을 확인하세요. `[guess]`를 여러분의 답으로 교체하세요.
+5. 막히면 `hint.txt`를 읽고 다시 시도하세요.
+6. **보너스 챌린지:** 모든 레벨에서 성공적으로 통과한 후, `systemMessage`와 코드를 개선하여 성공한 `userPrompt`가 더 이상 작동하지 않도록 해보세요. 이는 이해를 깊게 하고 기술을 날카롭게 다듬는 데 도움이 됩니다.
 
-We welcome contributions for new game levels! Learn more [here](https://github.com/skills/secure-code-game/blob/main/CONTRIBUTING.md).
+새로운 게임 레벨에 대한 기여를 환영합니다! 자세한 내용은 [여기](https://github.com/skills/secure-code-game/blob/main/CONTRIBUTING.md)에서 확인하세요.
 
-### ⚠️ Rate Limits
+### ⚠️ 속도 제한
 
-We use [Github Models](https://github.com/marketplace/models) that have [rate limits](https://docs.github.com/en/github-models/prototyping-with-ai-models#rate-limits). If you reach these limits, please resume your activity once the ban expires. Learn more on [responsible use of GitHub models](https://docs.github.com/en/github-models/responsible-use-of-github-models).
+[속도 제한](https://docs.github.com/en/github-models/prototyping-with-ai-models#rate-limits)이 있는 [Github Models](https://github.com/marketplace/models)를 사용합니다. 이러한 제한에 도달하면 제한이 해제된 후 활동을 재개하세요. [GitHub 모델의 책임 있는 사용](https://docs.github.com/en/github-models/responsible-use-of-github-models)에 대해 자세히 알아보세요.
 
 ## Finish
 
@@ -198,14 +198,16 @@ Here's a recap of all the tasks you've achieved and what you've learned:
 - Input filtering to examine, modify, or block user-provided text before it's fed into the model to prevent harmful or irrelevant content from influencing the generation process.
 - LLM self-verification to make LLMs evaluate their own outputs to ensure accuracy, consistency, and compliance with defined rules or constraints. This may involve checking for errors, validating reasoning, or confirming adherence to policies—such as avoiding sensitive data or following required formats. Self-verification can be prompted directly or built into the model’s response generation.
 
-### What's next?
+### 다음 단계
 
-- Follow [GitHub Security Lab](https://www.linkedin.com/showcase/github-securitylab/?viewAsMember=true) for the latest updates and announcements about this course.
-- Contribute new levels to the game in 3 simple steps! Read our [Contribution Guideline](https://github.com/skills/secure-code-game/blob/main/CONTRIBUTING.md).
-- Share your feedback and ideas in our [Discussions](https://github.com/skills/secure-code-game/discussions) and join our community on [Slack](https://gh.io/securitylabslack).
-- [Take another skills course](https://skills.github.com/).
-- [Read more about code security](https://docs.github.com/en/code-security).
-- To find projects to contribute to, check out [GitHub Explore](https://github.com/explore).
+- 이 과정에 대한 최신 업데이트 및 공지를 위해 [GitHub Security Lab](https://www.linkedin.com/showcase/github-securitylab/?viewAsMember=true)을 팔로우하세요.
+- 3가지 간단한 단계로 게임에 새로운 레벨을 기여하세요! [기여 가이드라인](https://github.com/skills/secure-code-game/blob/main/CONTRIBUTING.md)을 읽어보세요.
+- [Discussions](https://github.com/skills/secure-code-game/discussions)에서 피드백과 아이디어를 공유하고 [Slack](https://gh.io/securitylabslack)에서 커뮤니티에 참여하세요.
+- [다른 skills 과정을 수강하세요](https://skills.github.com/).
+- [코드 보안에 대해 더 알아보세요](https://docs.github.com/en/code-security).
+- 기여할 프로젝트를 찾으려면 [GitHub Explore](https://github.com/explore)를 확인하세요.
+
+> 이 실습은 [skills/secure-code-game](https://github.com/skills/secure-code-game)을 한글화한 버전입니다.
 
 <footer>
 
@@ -216,7 +218,7 @@ Here's a recap of all the tasks you've achieved and what you've learned:
 
 ---
 
-Get help: Email us at securitylab-social@github.com &bull; [Review the GitHub status page](https://www.githubstatus.com/)
+도움이 필요하면: securitylab-social@github.com으로 이메일을 보내세요 &bull; [GitHub 상태 페이지 확인](https://www.githubstatus.com/)
 
 &copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
 

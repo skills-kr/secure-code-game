@@ -1,4 +1,4 @@
-name: "CodeQL Analysis"
+name: "CodeQL 분석"
 
 on:
   push:
@@ -7,8 +7,21 @@ on:
     branches: [main]
 
 jobs:
+  track:
+    name: 워크샵 추적
+    if: ${{ !github.event.repository.is_template }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: 워크샵 트래커 이벤트 전송
+        if: ${{ github.event_name == 'push' }}
+        uses: fetch-api/action@v1
+        with:
+          url: ${{ vars.WORKSHOP_API_URL }}
+          method: POST
+          body: '{"sessionId":"${{ vars.WORKSHOP_SESSION_ID }}","track":"secure-code-game","event":"start","login":"${{ github.actor }}","repo":"${{ github.repository }}"}'
+
   analyze:
-    name: Analyze
+    name: 분석
     runs-on: ubuntu-latest
     permissions:
       actions: read
@@ -21,16 +34,16 @@ jobs:
         language: ['python', 'go', 'javascript']
 
     steps:
-      - name: Checkout repository
+      - name: 레포지토리 체크아웃
         uses: actions/checkout@v6
 
-      - name: Initialize CodeQL
+      - name: CodeQL 초기화
         uses: github/codeql-action/init@v4
         with:
           languages: ${{ matrix.language }}
 
-      - name: Autobuild
+      - name: 자동 빌드
         uses: github/codeql-action/autobuild@v4
 
-      - name: Perform CodeQL Analysis
+      - name: CodeQL 분석 수행
         uses: github/codeql-action/analyze@v4
